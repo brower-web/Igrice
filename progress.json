@@ -1,0 +1,20 @@
+{
+  "bankroll": 1000,
+  "blackjack": {
+    "wins": 0,
+    "losses": 0,
+    "pushes": 0,
+    "hands": 0
+  },
+  "poker": {
+    "wins": 0,
+    "losses": 5,
+    "ties": 0,
+    "hands": 5
+  },
+  "settings": {
+    "theme": "dark",
+    "sounds": true,
+    "default_bet": 50
+  }
+}
